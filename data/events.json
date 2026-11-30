@@ -1,18 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T09:03:47Z",
+  "generated_at": "2026-11-30T22:20:13Z",
   "event_count": 49,
   "events": [
-    {
-      "id": "4g01v6ihodovs63v189pqn4m85@google.com::2026-11-23",
-      "title": "Raven day (Priff)",
-      "start": "2026-11-23",
-      "end": "2026-11-24",
-      "all_day": true,
-      "description": "",
-      "location": "",
-      "status": "confirmed"
-    },
     {
       "id": "72hg98260b73l2jtk18tg7uu4s@google.com::2026-11-23",
       "title": "LAST DAY TO USE MTX ITEMS",
@@ -24,11 +14,11 @@
       "status": "confirmed"
     },
     {
-      "id": "1col6otvisg79023j3c87te494@google.com::2026-11-23T21:00:00Z",
-      "title": "CITADEL CAPPING RESET",
-      "start": "2026-11-23T21:00:00Z",
-      "end": "2026-11-23T21:30:00Z",
-      "all_day": false,
+      "id": "4g01v6ihodovs63v189pqn4m85@google.com::2026-11-23",
+      "title": "Raven day (Priff)",
+      "start": "2026-11-23",
+      "end": "2026-11-24",
+      "all_day": true,
       "description": "",
       "location": "",
       "status": "confirmed"
@@ -488,6 +478,16 @@
       "title": "Castlewars - 9PM gametime",
       "start": "2027-02-27T21:00:00Z",
       "end": "2027-02-27T21:30:00Z",
+      "all_day": false,
+      "description": "",
+      "location": "",
+      "status": "confirmed"
+    },
+    {
+      "id": "4hnberlukutbsdobq13kh2lbjd@google.com::2027-02-28T18:00:00Z",
+      "title": "Castlewars - 6PM GMT",
+      "start": "2027-02-28T18:00:00Z",
+      "end": "2027-02-28T19:00:00Z",
       "all_day": false,
       "description": "",
       "location": "",
