@@ -1,18 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T06:47:31Z",
-  "event_count": 49,
+  "generated_at": "2026-12-12T22:45:16Z",
+  "event_count": 48,
   "events": [
-    {
-      "id": "mr2v69brmotm8n4scsm6f5gqgp@google.com::2026-12-05T21:00:00Z",
-      "title": "Castlewars - 9PM gametime",
-      "start": "2026-12-05T21:00:00Z",
-      "end": "2026-12-05T21:30:00Z",
-      "all_day": false,
-      "description": "",
-      "location": "",
-      "status": "confirmed"
-    },
     {
       "id": "4g01v6ihodovs63v189pqn4m85@google.com::2026-12-06",
       "title": "Raven day (Priff)",
@@ -45,7 +35,7 @@
     },
     {
       "id": "62hcjq233o6ds707p4k08us7ob@google.com::2026-12-12T19:00:00Z",
-      "title": "7PM GMT - MOVIE  - VC Party - Movie stream",
+      "title": "7PM GMT -Die Hard MOVIE  - VC Party - Movie stream",
       "start": "2026-12-12T19:00:00Z",
       "end": "2026-12-12T21:00:00Z",
       "all_day": false,
@@ -134,8 +124,8 @@
       "status": "confirmed"
     },
     {
-      "id": "5ot2i2ob14fbqhems0ii9vo21h@google.com::2027-01-01",
-      "title": "Draw Monthly recruitment raffle",
+      "id": "4g01v6ihodovs63v189pqn4m85@google.com::2027-01-01",
+      "title": "Raven day (Priff)",
       "start": "2027-01-01",
       "end": "2027-01-02",
       "all_day": true,
@@ -144,8 +134,8 @@
       "status": "confirmed"
     },
     {
-      "id": "4g01v6ihodovs63v189pqn4m85@google.com::2027-01-01",
-      "title": "Raven day (Priff)",
+      "id": "5ot2i2ob14fbqhems0ii9vo21h@google.com::2027-01-01",
+      "title": "Draw Monthly recruitment raffle",
       "start": "2027-01-01",
       "end": "2027-01-02",
       "all_day": true,
