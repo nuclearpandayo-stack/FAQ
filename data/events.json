@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T08:49:11Z",
-  "event_count": 49,
+  "generated_at": "2026-12-18T15:24:01Z",
+  "event_count": 42,
   "events": [
     {
       "id": "62hcjq233o6ds707p4k08us7ob@google.com::2026-12-12T19:00:00Z",
-      "title": "7PM GMT -Die Hard MOVIE  - VC Party - Movie stream",
+      "title": "MOVIE  - VC Party - Movie stream",
       "start": "2026-12-12T19:00:00Z",
       "end": "2026-12-12T21:00:00Z",
       "all_day": false,
@@ -14,13 +14,13 @@
       "status": "confirmed"
     },
     {
-      "id": "jkj6kto1shipc9fog7eopvger8@google.com::2026-12-13T21:00:00Z",
-      "title": "Dungeoneering - 6PM Gametime",
-      "start": "2026-12-13T21:00:00Z",
-      "end": "2026-12-13T22:00:00Z",
+      "id": "jkj6kto1shipc9fog7eopvger8@google.com::2026-12-13T18:00:00Z",
+      "title": "Dungeoneering",
+      "start": "2026-12-13T18:00:00Z",
+      "end": "2026-12-13T20:00:00Z",
       "all_day": false,
       "description": "",
-      "location": "",
+      "location": "Daemonheim, W123",
       "status": "confirmed"
     },
     {
@@ -44,23 +44,13 @@
       "status": "confirmed"
     },
     {
-      "id": "mr2v69brmotm8n4scsm6f5gqgp@google.com::2026-12-19T21:00:00Z",
-      "title": "Castlewars - 9PM gametime",
-      "start": "2026-12-19T21:00:00Z",
-      "end": "2026-12-19T21:30:00Z",
-      "all_day": false,
-      "description": "",
-      "location": "",
-      "status": "confirmed"
-    },
-    {
       "id": "4hnberlukutbsdobq13kh2lbjd@google.com::2026-12-20T18:00:00Z",
-      "title": "Castlewars - 6PM GMT",
+      "title": "Castle Wars",
       "start": "2026-12-20T18:00:00Z",
-      "end": "2026-12-20T19:00:00Z",
+      "end": "2026-12-20T20:00:00Z",
       "all_day": false,
       "description": "",
-      "location": "",
+      "location": "Castle Wars, W123",
       "status": "confirmed"
     },
     {
@@ -74,13 +64,13 @@
       "status": "confirmed"
     },
     {
-      "id": "jkj6kto1shipc9fog7eopvger8@google.com::2026-12-27T21:00:00Z",
-      "title": "Dungeoneering - 6PM Gametime",
-      "start": "2026-12-27T21:00:00Z",
-      "end": "2026-12-27T22:00:00Z",
+      "id": "jkj6kto1shipc9fog7eopvger8@google.com::2026-12-27T18:00:00Z",
+      "title": "Dungeoneering",
+      "start": "2026-12-27T18:00:00Z",
+      "end": "2026-12-27T20:00:00Z",
       "all_day": false,
       "description": "",
-      "location": "",
+      "location": "Daemonheim, W123",
       "status": "confirmed"
     },
     {
@@ -89,16 +79,6 @@
       "start": "2026-12-28T21:00:00Z",
       "end": "2026-12-28T21:30:00Z",
       "all_day": false,
-      "description": "",
-      "location": "",
-      "status": "confirmed"
-    },
-    {
-      "id": "4g01v6ihodovs63v189pqn4m85@google.com::2027-01-01",
-      "title": "Raven day (Priff)",
-      "start": "2027-01-01",
-      "end": "2027-01-02",
-      "all_day": true,
       "description": "",
       "location": "",
       "status": "confirmed"
@@ -114,23 +94,23 @@
       "status": "confirmed"
     },
     {
-      "id": "mr2v69brmotm8n4scsm6f5gqgp@google.com::2027-01-02T21:00:00Z",
-      "title": "Castlewars - 9PM gametime",
-      "start": "2027-01-02T21:00:00Z",
-      "end": "2027-01-02T21:30:00Z",
-      "all_day": false,
+      "id": "4g01v6ihodovs63v189pqn4m85@google.com::2027-01-01",
+      "title": "Raven day (Priff)",
+      "start": "2027-01-01",
+      "end": "2027-01-02",
+      "all_day": true,
       "description": "",
       "location": "",
       "status": "confirmed"
     },
     {
       "id": "4hnberlukutbsdobq13kh2lbjd@google.com::2027-01-03T18:00:00Z",
-      "title": "Castlewars - 6PM GMT",
+      "title": "Castle Wars",
       "start": "2027-01-03T18:00:00Z",
-      "end": "2027-01-03T19:00:00Z",
+      "end": "2027-01-03T20:00:00Z",
       "all_day": false,
       "description": "",
-      "location": "",
+      "location": "Castle Wars, W123",
       "status": "confirmed"
     },
     {
@@ -145,7 +125,7 @@
     },
     {
       "id": "62hcjq233o6ds707p4k08us7ob@google.com::2027-01-09T19:00:00Z",
-      "title": "7PM GMT - MOVIE  - VC Party - Movie stream",
+      "title": "MOVIE  - VC Party - Movie stream",
       "start": "2027-01-09T19:00:00Z",
       "end": "2027-01-09T21:00:00Z",
       "all_day": false,
@@ -154,13 +134,13 @@
       "status": "confirmed"
     },
     {
-      "id": "jkj6kto1shipc9fog7eopvger8@google.com::2027-01-10T21:00:00Z",
-      "title": "Dungeoneering - 6PM Gametime",
-      "start": "2027-01-10T21:00:00Z",
-      "end": "2027-01-10T22:00:00Z",
+      "id": "jkj6kto1shipc9fog7eopvger8@google.com::2027-01-10T18:00:00Z",
+      "title": "Dungeoneering",
+      "start": "2027-01-10T18:00:00Z",
+      "end": "2027-01-10T20:00:00Z",
       "all_day": false,
       "description": "",
-      "location": "",
+      "location": "Daemonheim, W123",
       "status": "confirmed"
     },
     {
@@ -184,23 +164,13 @@
       "status": "confirmed"
     },
     {
-      "id": "mr2v69brmotm8n4scsm6f5gqgp@google.com::2027-01-16T21:00:00Z",
-      "title": "Castlewars - 9PM gametime",
-      "start": "2027-01-16T21:00:00Z",
-      "end": "2027-01-16T21:30:00Z",
-      "all_day": false,
-      "description": "",
-      "location": "",
-      "status": "confirmed"
-    },
-    {
       "id": "4hnberlukutbsdobq13kh2lbjd@google.com::2027-01-17T18:00:00Z",
-      "title": "Castlewars - 6PM GMT",
+      "title": "Castle Wars",
       "start": "2027-01-17T18:00:00Z",
-      "end": "2027-01-17T19:00:00Z",
+      "end": "2027-01-17T20:00:00Z",
       "all_day": false,
       "description": "",
-      "location": "",
+      "location": "Castle Wars, W123",
       "status": "confirmed"
     },
     {
@@ -214,13 +184,13 @@
       "status": "confirmed"
     },
     {
-      "id": "jkj6kto1shipc9fog7eopvger8@google.com::2027-01-24T21:00:00Z",
-      "title": "Dungeoneering - 6PM Gametime",
-      "start": "2027-01-24T21:00:00Z",
-      "end": "2027-01-24T22:00:00Z",
+      "id": "jkj6kto1shipc9fog7eopvger8@google.com::2027-01-24T18:00:00Z",
+      "title": "Dungeoneering",
+      "start": "2027-01-24T18:00:00Z",
+      "end": "2027-01-24T20:00:00Z",
       "all_day": false,
       "description": "",
-      "location": "",
+      "location": "Daemonheim, W123",
       "status": "confirmed"
     },
     {
@@ -244,23 +214,13 @@
       "status": "confirmed"
     },
     {
-      "id": "mr2v69brmotm8n4scsm6f5gqgp@google.com::2027-01-30T21:00:00Z",
-      "title": "Castlewars - 9PM gametime",
-      "start": "2027-01-30T21:00:00Z",
-      "end": "2027-01-30T21:30:00Z",
-      "all_day": false,
-      "description": "",
-      "location": "",
-      "status": "confirmed"
-    },
-    {
       "id": "4hnberlukutbsdobq13kh2lbjd@google.com::2027-01-31T18:00:00Z",
-      "title": "Castlewars - 6PM GMT",
+      "title": "Castle Wars",
       "start": "2027-01-31T18:00:00Z",
-      "end": "2027-01-31T19:00:00Z",
+      "end": "2027-01-31T20:00:00Z",
       "all_day": false,
       "description": "",
-      "location": "",
+      "location": "Castle Wars, W123",
       "status": "confirmed"
     },
     {
@@ -284,13 +244,13 @@
       "status": "confirmed"
     },
     {
-      "id": "jkj6kto1shipc9fog7eopvger8@google.com::2027-02-07T21:00:00Z",
-      "title": "Dungeoneering - 6PM Gametime",
-      "start": "2027-02-07T21:00:00Z",
-      "end": "2027-02-07T22:00:00Z",
+      "id": "jkj6kto1shipc9fog7eopvger8@google.com::2027-02-07T18:00:00Z",
+      "title": "Dungeoneering",
+      "start": "2027-02-07T18:00:00Z",
+      "end": "2027-02-07T20:00:00Z",
       "all_day": false,
       "description": "",
-      "location": "",
+      "location": "Daemonheim, W123",
       "status": "confirmed"
     },
     {
@@ -315,7 +275,7 @@
     },
     {
       "id": "62hcjq233o6ds707p4k08us7ob@google.com::2027-02-13T19:00:00Z",
-      "title": "7PM GMT - MOVIE  - VC Party - Movie stream",
+      "title": "MOVIE  - VC Party - Movie stream",
       "start": "2027-02-13T19:00:00Z",
       "end": "2027-02-13T21:00:00Z",
       "all_day": false,
@@ -324,23 +284,13 @@
       "status": "confirmed"
     },
     {
-      "id": "mr2v69brmotm8n4scsm6f5gqgp@google.com::2027-02-13T21:00:00Z",
-      "title": "Castlewars - 9PM gametime",
-      "start": "2027-02-13T21:00:00Z",
-      "end": "2027-02-13T21:30:00Z",
-      "all_day": false,
-      "description": "",
-      "location": "",
-      "status": "confirmed"
-    },
-    {
       "id": "4hnberlukutbsdobq13kh2lbjd@google.com::2027-02-14T18:00:00Z",
-      "title": "Castlewars - 6PM GMT",
+      "title": "Castle Wars",
       "start": "2027-02-14T18:00:00Z",
-      "end": "2027-02-14T19:00:00Z",
+      "end": "2027-02-14T20:00:00Z",
       "all_day": false,
       "description": "",
-      "location": "",
+      "location": "Castle Wars, W123",
       "status": "confirmed"
     },
     {
@@ -354,13 +304,13 @@
       "status": "confirmed"
     },
     {
-      "id": "jkj6kto1shipc9fog7eopvger8@google.com::2027-02-21T21:00:00Z",
-      "title": "Dungeoneering - 6PM Gametime",
-      "start": "2027-02-21T21:00:00Z",
-      "end": "2027-02-21T22:00:00Z",
+      "id": "jkj6kto1shipc9fog7eopvger8@google.com::2027-02-21T18:00:00Z",
+      "title": "Dungeoneering",
+      "start": "2027-02-21T18:00:00Z",
+      "end": "2027-02-21T20:00:00Z",
       "all_day": false,
       "description": "",
-      "location": "",
+      "location": "Daemonheim, W123",
       "status": "confirmed"
     },
     {
@@ -384,23 +334,13 @@
       "status": "confirmed"
     },
     {
-      "id": "mr2v69brmotm8n4scsm6f5gqgp@google.com::2027-02-27T21:00:00Z",
-      "title": "Castlewars - 9PM gametime",
-      "start": "2027-02-27T21:00:00Z",
-      "end": "2027-02-27T21:30:00Z",
-      "all_day": false,
-      "description": "",
-      "location": "",
-      "status": "confirmed"
-    },
-    {
       "id": "4hnberlukutbsdobq13kh2lbjd@google.com::2027-02-28T18:00:00Z",
-      "title": "Castlewars - 6PM GMT",
+      "title": "Castle Wars",
       "start": "2027-02-28T18:00:00Z",
-      "end": "2027-02-28T19:00:00Z",
+      "end": "2027-02-28T20:00:00Z",
       "all_day": false,
       "description": "",
-      "location": "",
+      "location": "Castle Wars, W123",
       "status": "confirmed"
     },
     {
@@ -434,13 +374,13 @@
       "status": "confirmed"
     },
     {
-      "id": "jkj6kto1shipc9fog7eopvger8@google.com::2027-03-07T21:00:00Z",
-      "title": "Dungeoneering - 6PM Gametime",
-      "start": "2027-03-07T21:00:00Z",
-      "end": "2027-03-07T22:00:00Z",
+      "id": "jkj6kto1shipc9fog7eopvger8@google.com::2027-03-07T18:00:00Z",
+      "title": "Dungeoneering",
+      "start": "2027-03-07T18:00:00Z",
+      "end": "2027-03-07T20:00:00Z",
       "all_day": false,
       "description": "",
-      "location": "",
+      "location": "Daemonheim, W123",
       "status": "confirmed"
     },
     {
@@ -455,7 +395,7 @@
     },
     {
       "id": "62hcjq233o6ds707p4k08us7ob@google.com::2027-03-13T19:00:00Z",
-      "title": "7PM GMT - MOVIE  - VC Party - Movie stream",
+      "title": "MOVIE  - VC Party - Movie stream",
       "start": "2027-03-13T19:00:00Z",
       "end": "2027-03-13T21:00:00Z",
       "all_day": false,
@@ -464,23 +404,13 @@
       "status": "confirmed"
     },
     {
-      "id": "mr2v69brmotm8n4scsm6f5gqgp@google.com::2027-03-13T21:00:00Z",
-      "title": "Castlewars - 9PM gametime",
-      "start": "2027-03-13T21:00:00Z",
-      "end": "2027-03-13T21:30:00Z",
-      "all_day": false,
-      "description": "",
-      "location": "",
-      "status": "confirmed"
-    },
-    {
       "id": "4hnberlukutbsdobq13kh2lbjd@google.com::2027-03-14T18:00:00Z",
-      "title": "Castlewars - 6PM GMT",
+      "title": "Castle Wars",
       "start": "2027-03-14T18:00:00Z",
-      "end": "2027-03-14T19:00:00Z",
+      "end": "2027-03-14T20:00:00Z",
       "all_day": false,
       "description": "",
-      "location": "",
+      "location": "Castle Wars, W123",
       "status": "confirmed"
     },
     {
