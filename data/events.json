@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T11:42:21Z",
-  "event_count": 41,
+  "generated_at": "2026-12-21T20:26:22Z",
+  "event_count": 42,
   "events": [
     {
       "id": "1col6otvisg79023j3c87te494@google.com::2026-12-14T21:00:00Z",
@@ -411,6 +411,16 @@
       "all_day": true,
       "description": "",
       "location": "",
+      "status": "confirmed"
+    },
+    {
+      "id": "jkj6kto1shipc9fog7eopvger8@google.com::2027-03-21T18:00:00Z",
+      "title": "Dungeoneering",
+      "start": "2027-03-21T18:00:00Z",
+      "end": "2027-03-21T20:00:00Z",
+      "all_day": false,
+      "description": "",
+      "location": "Daemonheim, W123",
       "status": "confirmed"
     }
   ]
