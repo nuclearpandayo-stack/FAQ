@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T19:10:54Z",
-  "event_count": 37,
+  "generated_at": "2026-12-30T00:30:20Z",
+  "event_count": 38,
   "events": [
     {
       "id": "jkj6kto1shipc9fog7eopvger8@google.com::2026-12-27T18:00:00Z",
@@ -371,6 +371,16 @@
       "all_day": false,
       "description": "",
       "location": "Castle Wars, W123",
+      "status": "confirmed"
+    },
+    {
+      "id": "1col6otvisg79023j3c87te494@google.com::2027-03-29T21:00:00Z",
+      "title": "CITADEL CAPPING RESET",
+      "start": "2027-03-29T21:00:00Z",
+      "end": "2027-03-29T21:30:00Z",
+      "all_day": false,
+      "description": "",
+      "location": "",
       "status": "confirmed"
     }
   ]
